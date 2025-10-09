@@ -1,0 +1,29 @@
+body {
+    background-color: lightgrey;
+}
+
+header nav {
+    font-family: "Helvetica Neue";
+    font-weight: normal;
+    display: flex;
+    padding: 2rem 1rem;
+    background-color: white;
+    justify-content: space-between;
+}
+
+.left a {
+    margin: 0 10px;
+
+}
+
+img {
+    height: 40px; /* Fixed height */
+    width: auto; /* Maintains aspect ratio */
+    /* OR */
+}
+
+.right a {
+    margin: 0 10px;
+    background-color: lightgrey;
+    border-radius: 20px;
+}

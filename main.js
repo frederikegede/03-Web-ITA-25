@@ -19,26 +19,36 @@ function getStartupName() {
 console.log(getStartupName());
 
 // https://www.w3schools.com/js/js_random.asp har brugt denne hjemmeside for at finde ud af hvordan man bruger Math.floor og Math.random
+
+//---------------------------------------------------------------------------
+
 // 03 Treasure Hunter
-let island = ['-', '-', 'T', '-', '-'];
+// Level 1: Log how many moves there are in the island
 
-function howManyMoves(island) {
-    console.log(`You can make ${island.length} moves on the island`)
+// Level 2: For each move, log if treasure is found
+function treasureMoves() {
+    let island = ['-', '-', 'T', '-', '-'];
+    console.log(`There are ${island.length} moves in the island`);
+
+    let treasureCounter = 0;
+    for (let i = 0; i < island.length; i++)
+        if (island[i] === "T") {
+            console.log(`Treasure found at move ${i + 1}`);
+            treasureCounter++;
+        } else {
+            console.log(`no treasure found at move ${i + 1}...`)
+        }
+    return treasureCounter;
 }
 
+// Level 3: Log how many treasures there are in the island
+console.log(`There were ${treasureMoves()} treasures in the island`);
 
-function getTreasure(move) {
-    if (console.log('T')) {
-        0
-        return true
-    } else {
-        return false
-    }
-}
+//------------------------------------------------------------------------
 
 // 04 Student Grades Analysis
 // Create an array that holds 8 grades (integers between 0 and 100) representing the scores of different students - level 1
-const studentGrades = ['99', '89', '79', '65', '40', '59', '73', '90']
+let studentGrades = ['99', '89', '79', '65', '40', '59', '73', '90']
 // Log out how many grades there are - level 1
 console.log(studentGrades.length)
 
@@ -65,6 +75,8 @@ function whatLetterGrade(numberGrade) {
 
 console.log(whatLetterGrade("82"))
 
+// ----------------------------------------------------------------------
+
 // 06 Dice Rolling Championship
 let player1 = prompt("State your Name")
 let player2 = prompt("State your Name")
@@ -77,9 +89,9 @@ function rollDice() {
     return Math.floor(Math.random() * 6) + 1;
 }
 
-prompt(`${player1} Is fate on your side... PRESS ENTER TO FINDER OUT`)
+prompt(`${player1} Is fate on your side... PRESS ENTER TO FIND OUT`)
 console.log(`${player1} rolled and got: ${rollDice()}!`)
-prompt(`${player2} Is fate on your side... PRESS ENTER TO FINDER OUT`)
+prompt(`${player2} Is fate on your side... PRESS ENTER TO FIND OUT`)
 console.log(`${player2} rolled and got: ${rollDice()}!`)
 
 
