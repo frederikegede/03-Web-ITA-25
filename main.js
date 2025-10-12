@@ -120,6 +120,10 @@ console.log(`Welcome to the Dice Rolling Championship!
 Player 1: ${player1} 
 Player 2: ${player2}`)
 
+//total score:
+let totalPlayer1 = 0;
+let totalPlayer2 = 0;
+
 function rollDice() {
     return Math.floor(Math.random() * 6) + 1;
 }
@@ -128,6 +132,38 @@ prompt(`${player1} Is fate on your side... PRESS ENTER TO FIND OUT`)
 console.log(`${player1} rolled and got: ${rollDice()}!`)
 prompt(`${player2} Is fate on your side... PRESS ENTER TO FIND OUT`)
 console.log(`${player2} rolled and got: ${rollDice()}!`)
+
+//Loop til 10 runder:
+for (let round = 1; round <= 10; round++) {
+    console.log(`Round ${round}:`);
+
+    // Player 1
+    prompt(`${player1}, press Enter to roll...`);
+    let rollPlayer1 = rollDice();
+    totalPlayer1 += rollPlayer1;
+    console.log(`${player1} rolled and got: ${rollPlayer1} (Total: ${totalPlayer1})`);
+
+    // Player 2
+    prompt(`${player2}, press Enter to roll...`);
+    let rollPlayer2 = rollDice();
+    totalPlayer2 += rollPlayer2;
+    console.log(`${player2} rolled and got: ${rollPlayer2} (Total: ${totalPlayer2})`);
+}
+
+// Afslutning
+console.log("\n🎉 Game Over! 🎉");
+console.log("Final Scores:");
+console.log(`${player1}: ${totalPlayer1}`);
+console.log(`${player2}: ${totalPlayer2}`);
+
+if (totalPlayer1 > totalPlayer2) {
+    console.log(`🏆 ${player1} wins the championship! 🏆`);
+} else if (totalPlayer2 > totalPlayer1) {
+    console.log(`🏆 ${player2} wins the championship! 🏆`);
+} else {
+    console.log("It's a tie!");
+}
+
 
 
 
