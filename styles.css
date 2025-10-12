@@ -6,24 +6,75 @@ header nav {
     font-family: "Helvetica Neue";
     font-weight: normal;
     display: flex;
-    padding: 2rem 1rem;
+    padding: 1rem 1rem;
     background-color: white;
     justify-content: space-between;
 }
 
 .left a {
-    margin: 0 10px;
-
+    margin: 0 20px;
+    text-align: right;
+    font-size: large;
 }
 
-img {
-    height: 40px; /* Fixed height */
-    width: auto; /* Maintains aspect ratio */
-    /* OR */
+.logo {
+    height: 50px;
+    width: auto;
 }
 
 .right a {
-    margin: 0 10px;
+    margin: 0 20px;
     background-color: lightgrey;
     border-radius: 20px;
+    font-size: larger;
+}
+
+/* INDHOLD */
+
+ul {
+    list-style: none;
+}
+
+.dividerForNews {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 150px;
+    background-color: lightgrey;
+}
+
+.breakingDiv {
+    margin: 0 350px;
+    height: 10vh;
+    display: grid;
+    place-items: center;
+    background-color: yellow;
+}
+
+.allNews {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+.NobelPicture {
+    width: 50rem;
+    height: 25rem;
+}
+
+.secondNews {
+    background-color: white;
+    display: grid;
+    grid-template-columns: auto;
+    gap: 1rem;
+}
+
+.thirdNews {
+    background-color: white;
+    display: grid;
+    grid-template-columns: auto;
+    gap: 1rem;
 }

@@ -1,7 +1,5 @@
 // 02 Startup Name Generator
-// Array 1: First part of the startup name
 const firstWords = ["Tech", "Inno", "Smart", "Blue", "Next", "Bright", "Quantum", "Rapid", "Future", "Digital"];
-// Array 2: Second part of the startup name
 const secondWords = ["Vision", "Solutions", "Systems", "Works", "Dynamics", "Hub", "Network", "Innovations", "Labs", "Path"];
 
 function getStartupName() {
@@ -48,7 +46,7 @@ console.log(`There were ${treasureMoves()} treasures in the island`);
 
 // 04 Student Grades Analysis
 // Create an array that holds 8 grades (integers between 0 and 100) representing the scores of different students - level 1
-let studentGrades = ['99', '89', '79', '65', '40', '59', '73', '90']
+const studentGrades = ['99', '89', '79', '65', '40', '59', '73', '90']
 // Log out how many grades there are - level 1
 console.log(studentGrades.length)
 
@@ -75,6 +73,43 @@ function whatLetterGrade(numberGrade) {
 
 console.log(whatLetterGrade("82"))
 
+// Evaluate overall class performance - level 2
+//forstår ikke hvorfor den giver mig et 1248724567574673.8 og ikke gennemsnittet som er 74,25
+const getAverage = (studentGrades) => studentGrades.reduce((sum, currentValue) => sum + currentValue, 0) / studentGrades.length;
+console.log(getAverage(studentGrades))
+
+// har brugt denne hjemmeide og prøvede begge metoder, men fik samme resultat https://www.explainthis.io/en/swe/find-average-in-an-array
+
+function classPerformance(studentGrades) {
+    let sumGrade = studentGrades.reduce((total, studentGrades) => total + studentGrades, 0);
+    const average = sumGrade / studentGrades.length;
+    if (average >= 90) {
+        return "Excellent";
+    } else if (average >= 80) {
+        return "Good";
+    } else if (average >= 70) {
+        return "Satisfactory";
+    } else {
+        return "Needs Improvement";
+    }
+}
+
+console.log(getAverage(studentGrades))
+
+function averageGrade(numberGrade) {
+    let sumGrade = Number(numberGrade);
+    if (sumGrade >= 90 && sumGrade <= 100) {
+        return "Excellent"
+    } else if (sumGrade >= 80 && sumGrade <= 89) {
+        return "Good"
+    } else if (sumGrade >= 70 && sumGrade <= 79) {
+        return "Satisfactory"
+    } else if (sumGrade >= 0 && sumGrade <= 69) {
+        return "Needs Improvement"
+    }
+}
+
+console.log(averageGrade("80"))
 // ----------------------------------------------------------------------
 
 // 06 Dice Rolling Championship
@@ -93,7 +128,6 @@ prompt(`${player1} Is fate on your side... PRESS ENTER TO FIND OUT`)
 console.log(`${player1} rolled and got: ${rollDice()}!`)
 prompt(`${player2} Is fate on your side... PRESS ENTER TO FIND OUT`)
 console.log(`${player2} rolled and got: ${rollDice()}!`)
-
 
 
 
